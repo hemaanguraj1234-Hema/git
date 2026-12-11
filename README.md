@@ -1,1 +1,1 @@
-![Student Management System Screenshot](./public/ph.png)
+![Student Management System Screenshot](./public/ph.PNG)
