@@ -73,14 +73,22 @@ function App() {
         <Sidebar />
 
         <main className="content">
-          <Dashboard students={students} />
 
-          <StudentForm addStudent={addStudent} />
+          <section id="dashboard">
+            <Dashboard students={students} />
+          </section>
 
-          <StudentList
-            students={students}
-            deleteStudent={deleteStudent}
-          />
+          <section id="add-student">
+            <StudentForm addStudent={addStudent} />
+          </section>
+
+          <section id="students">
+            <StudentList
+              students={students}
+              deleteStudent={deleteStudent}
+            />
+          </section>
+
         </main>
       </div>
 

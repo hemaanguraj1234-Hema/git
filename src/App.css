@@ -144,3 +144,23 @@ th {
   padding: 15px;
 }
 
+.sidebar a {
+  display: block;
+  padding: 15px 0;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sidebar a:hover {
+  color: #b8caff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 20px;
+}
+
